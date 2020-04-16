@@ -3,11 +3,9 @@ About this mod
 Custom Text Colors is a mod that should allow ressourcepacks to change the color of texts previously hardcoded. It is intended as a complementary mod to OptiFine.  
 It was created because i wanted to change the textures of the enchantment table gui, but it clashed with the text and became unreadable.
 
-This mod should allow every single text to be edited separately that either:
- - has a different color in vanilla
- - can have a different background (with OptiFine)
+If a text can have a different background it should be individually configurable. For obvious reasons texts on the same background that have different colors in vanilla should be as well.
 
-There are more different text-types then required by those, because it was convenient to add them and they don't hurt anyone :frog:. There are also some you'd normally change together but theoretically could have different backgrounds. These are grouped together under one name but can be specified individually if desired.  
+There are more different text-types then required by those requirements, because it was convenient to add them and they don't hurt anyone :frog:. There are also some you'd normally change together that theoretically could have different backgrounds. Both (the unnecessarily separated and the ones usually changed together) are grouped together under group names but can be specified individually if desired.  
 
 If you find a text in **vanilla** minecraft which color is not set in the resource or the data packs and you can't change with this mod, or you want to edit some text color more precisely, please write an issue. 
 
